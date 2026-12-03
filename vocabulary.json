@@ -1,5 +1,5 @@
 {
-  "version": "2026-04-24",
+  "version": "2026-12-03",
   "roleNames": [
     "Header",
     "Content",
@@ -55,6 +55,7 @@
   "objectElementNames": [
     "Text",
     "Image",
+    "Thumbnail",
     "Icon",
     "Line",
     "Dim",
